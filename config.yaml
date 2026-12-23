@@ -1,0 +1,43 @@
+schema_version: 3
+campaign:
+  name: "verify-usability-c"
+  title: "Usability test C: minuet and song from an encoding"
+  description: "Usability test of the encoding alignment. Can be deleted."
+  instigator: "297915765"
+  repo_id: 1508889372
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "develop-reduced-workflow"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.png"
+    - "sources/img/02.png"
+  header:
+    title: "Test song in C"
+    composer: ""
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "measure-detection"
+    path: "sources/piece-01/score.mei"
+    encoding: "sources/piece-01/upload.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 2520, lry: 1800 }
+      - { surface: 2, ulx: 0, uly: 0, lrx: 2520, lry: 1800 }
+    header:
+      title: "Test song in C"
+      composer: ""
+validation:
+  required_validations: 1
+  pass_threshold: 1
+  allow_self_validation: true
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10
