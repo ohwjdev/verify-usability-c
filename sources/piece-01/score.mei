@@ -134,509 +134,115 @@
                   </staffGrp>
                </scoreDef>
                <section xml:id="section-1-1" n="1">
-                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
-                  <measure xml:id="measure-1" n="1" facs="#zone-1-1">
-                     <staff xml:id="u-staff-1" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-1" n="1">
-                           <note xml:id="u-note-1" pname="c" oct="4" dur="4"/>
-                           <note xml:id="u-note-2" pname="e" oct="4" dur="4"/>
-                           <note xml:id="u-note-3" pname="g" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-2" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-2" n="1">
-                           <beam xml:id="u-beam-1">
-                              <note xml:id="u-note-4" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-5" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-6" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-7" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-8" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-9" pname="g" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-3" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-3" n="1">
-                           <note xml:id="u-note-10" pname="c" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-2" n="2" facs="#zone-1-2">
-                     <staff xml:id="u-staff-4" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-4" n="1">
-                           <note xml:id="u-note-11" pname="f" oct="4" dur="4"/>
-                           <note xml:id="u-note-12" pname="a" oct="4" dur="4"/>
-                           <note xml:id="u-note-13" pname="c" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-5" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-5" n="1">
-                           <beam xml:id="u-beam-2">
-                              <note xml:id="u-note-14" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-15" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-16" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-17" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-18" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-19" pname="c" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-6" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-6" n="1">
-                           <note xml:id="u-note-20" pname="f" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-3" n="3" facs="#zone-1-3">
-                     <staff xml:id="u-staff-7" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-7" n="1">
-                           <note xml:id="u-note-21" pname="b" oct="4" dur="4"/>
-                           <note xml:id="u-note-22" pname="d" oct="4" dur="4"/>
-                           <note xml:id="u-note-23" pname="f" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-8" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-8" n="1">
-                           <beam xml:id="u-beam-3">
-                              <note xml:id="u-note-24" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-25" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-26" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-27" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-28" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-29" pname="f" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-9" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-9" n="1">
-                           <note xml:id="u-note-30" pname="b" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
-                     <staff xml:id="u-staff-10" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-10" n="1">
-                           <note xml:id="u-note-31" pname="e" oct="4" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-11" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-11" n="1">
-                           <beam xml:id="u-beam-4">
-                              <note xml:id="u-note-32" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-33" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-34" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-35" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-36" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-37" pname="b" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-12" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-12" n="1">
-                           <note xml:id="u-note-38" pname="e" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="u-staff-13" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-13" n="1">
-                           <note xml:id="u-note-39" pname="a" oct="4" dur="4"/>
-                           <note xml:id="u-note-40" pname="c" oct="4" dur="4"/>
-                           <note xml:id="u-note-41" pname="e" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-14" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-14" n="1">
-                           <beam xml:id="u-beam-5">
-                              <note xml:id="u-note-42" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-43" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-44" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-45" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-46" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-47" pname="e" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-15" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-15" n="1">
-                           <note xml:id="u-note-48" pname="a" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-1-6" n="1"/>
-                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
-                     <staff xml:id="staff-1" n="1">
-                        <layer xml:id="layer-1" n="1"/>
-                     </staff>
-                     <staff xml:id="staff-2" n="2">
-                        <layer xml:id="layer-2" n="1"/>
-                     </staff>
-                     <staff xml:id="staff-3" n="3">
-                        <layer xml:id="layer-3" n="1"/>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-7" n="7" facs="#zone-1-7">
-                     <staff xml:id="u-staff-16" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-16" n="1">
-                           <note xml:id="u-note-49" pname="g" oct="4" dur="4"/>
-                           <note xml:id="u-note-50" pname="b" oct="4" dur="4"/>
-                           <note xml:id="u-note-51" pname="d" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-17" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-17" n="1">
-                           <beam xml:id="u-beam-6">
-                              <note xml:id="u-note-52" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-53" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-54" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-55" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-56" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-57" pname="d" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-18" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-18" n="1">
-                           <note xml:id="u-note-58" pname="g" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-8" n="8" right="rptend" facs="#zone-1-8">
-                     <staff xml:id="u-staff-19" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-19" n="1">
-                           <note xml:id="u-note-59" pname="c" oct="4" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-20" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-20" n="1">
-                           <beam xml:id="u-beam-7">
-                              <note xml:id="u-note-60" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-61" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-62" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-63" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-64" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-65" pname="g" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-21" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-21" n="1">
-                           <note xml:id="u-note-66" pname="c" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
+               <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+               <measure xml:id="measure-1" n="1" facs="#zone-1-1">
+                  <staff xml:id="u-staff-1" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-1" n="1"><note xml:id="u-note-1" pname="c" oct="4" dur="4"/><note xml:id="u-note-2" pname="e" oct="4" dur="4"/><note xml:id="u-note-3" pname="g" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-2" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-2" n="1"><beam xml:id="u-beam-1"><note xml:id="u-note-4" pname="c" oct="4" dur="8"/><note xml:id="u-note-5" pname="e" oct="4" dur="8"/><note xml:id="u-note-6" pname="g" oct="4" dur="8"/><note xml:id="u-note-7" pname="c" oct="4" dur="8"/><note xml:id="u-note-8" pname="e" oct="4" dur="8"/><note xml:id="u-note-9" pname="g" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-3" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-3" n="1"><note xml:id="u-note-10" pname="c" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-2" n="2" facs="#zone-1-2">
+                  <staff xml:id="u-staff-4" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-4" n="1"><note xml:id="u-note-11" pname="f" oct="4" dur="4"/><note xml:id="u-note-12" pname="a" oct="4" dur="4"/><note xml:id="u-note-13" pname="c" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-5" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-5" n="1"><beam xml:id="u-beam-2"><note xml:id="u-note-14" pname="f" oct="4" dur="8"/><note xml:id="u-note-15" pname="a" oct="4" dur="8"/><note xml:id="u-note-16" pname="c" oct="4" dur="8"/><note xml:id="u-note-17" pname="f" oct="4" dur="8"/><note xml:id="u-note-18" pname="a" oct="4" dur="8"/><note xml:id="u-note-19" pname="c" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-6" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-6" n="1"><note xml:id="u-note-20" pname="f" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-3" n="3" facs="#zone-1-3">
+                  <staff xml:id="u-staff-7" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-7" n="1"><note xml:id="u-note-21" pname="b" oct="4" dur="4"/><note xml:id="u-note-22" pname="d" oct="4" dur="4"/><note xml:id="u-note-23" pname="f" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-8" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-8" n="1"><beam xml:id="u-beam-3"><note xml:id="u-note-24" pname="b" oct="4" dur="8"/><note xml:id="u-note-25" pname="d" oct="4" dur="8"/><note xml:id="u-note-26" pname="f" oct="4" dur="8"/><note xml:id="u-note-27" pname="b" oct="4" dur="8"/><note xml:id="u-note-28" pname="d" oct="4" dur="8"/><note xml:id="u-note-29" pname="f" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-9" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-9" n="1"><note xml:id="u-note-30" pname="b" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <staff xml:id="u-staff-10" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-10" n="1"><note xml:id="u-note-31" pname="e" oct="4" dur="2" dots="1"/></layer></staff>
+                  <staff xml:id="u-staff-11" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-11" n="1"><beam xml:id="u-beam-4"><note xml:id="u-note-32" pname="e" oct="4" dur="8"/><note xml:id="u-note-33" pname="g" oct="4" dur="8"/><note xml:id="u-note-34" pname="b" oct="4" dur="8"/><note xml:id="u-note-35" pname="e" oct="4" dur="8"/><note xml:id="u-note-36" pname="g" oct="4" dur="8"/><note xml:id="u-note-37" pname="b" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-12" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-12" n="1"><note xml:id="u-note-38" pname="e" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-5" n="5" facs="#zone-1-5">
+                  <staff xml:id="u-staff-13" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-13" n="1"><note xml:id="u-note-39" pname="a" oct="4" dur="4"/><note xml:id="u-note-40" pname="c" oct="4" dur="4"/><note xml:id="u-note-41" pname="e" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-14" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-14" n="1"><beam xml:id="u-beam-5"><note xml:id="u-note-42" pname="a" oct="4" dur="8"/><note xml:id="u-note-43" pname="c" oct="4" dur="8"/><note xml:id="u-note-44" pname="e" oct="4" dur="8"/><note xml:id="u-note-45" pname="a" oct="4" dur="8"/><note xml:id="u-note-46" pname="c" oct="4" dur="8"/><note xml:id="u-note-47" pname="e" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-15" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-15" n="1"><note xml:id="u-note-48" pname="a" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-1-6" n="1"/>
+               <measure xml:id="measure-6" n="6" facs="#zone-1-6">
+                  <staff xml:id="staff-1" n="1"><layer xml:id="layer-1" n="1"/></staff>
+                  <staff xml:id="staff-2" n="2"><layer xml:id="layer-2" n="1"/></staff>
+                  <staff xml:id="staff-3" n="3"><layer xml:id="layer-3" n="1"/></staff>
+               </measure>
+               <measure xml:id="measure-7" n="7" facs="#zone-1-7">
+                  <staff xml:id="u-staff-16" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-16" n="1"><note xml:id="u-note-49" pname="g" oct="4" dur="4"/><note xml:id="u-note-50" pname="b" oct="4" dur="4"/><note xml:id="u-note-51" pname="d" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-17" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-17" n="1"><beam xml:id="u-beam-6"><note xml:id="u-note-52" pname="g" oct="4" dur="8"/><note xml:id="u-note-53" pname="b" oct="4" dur="8"/><note xml:id="u-note-54" pname="d" oct="4" dur="8"/><note xml:id="u-note-55" pname="g" oct="4" dur="8"/><note xml:id="u-note-56" pname="b" oct="4" dur="8"/><note xml:id="u-note-57" pname="d" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-18" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-18" n="1"><note xml:id="u-note-58" pname="g" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-8" n="8" right="rptend" facs="#zone-1-8">
+                  <staff xml:id="u-staff-19" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-19" n="1"><note xml:id="u-note-59" pname="c" oct="4" dur="2" dots="1"/></layer></staff>
+                  <staff xml:id="u-staff-20" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-20" n="1"><beam xml:id="u-beam-7"><note xml:id="u-note-60" pname="c" oct="4" dur="8"/><note xml:id="u-note-61" pname="e" oct="4" dur="8"/><note xml:id="u-note-62" pname="g" oct="4" dur="8"/><note xml:id="u-note-63" pname="c" oct="4" dur="8"/><note xml:id="u-note-64" pname="e" oct="4" dur="8"/><note xml:id="u-note-65" pname="g" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-21" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-21" n="1"><note xml:id="u-note-66" pname="c" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
                </section>
                <section xml:id="section-1-2" n="2">
-                  <measure xml:id="measure-9" n="9" facs="#zone-1-9">
-                     <staff xml:id="u-staff-22" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-22" n="1">
-                           <note xml:id="u-note-67" pname="f" oct="4" dur="4"/>
-                           <note xml:id="u-note-68" pname="a" oct="4" dur="4"/>
-                           <note xml:id="u-note-69" pname="c" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-23" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-23" n="1">
-                           <beam xml:id="u-beam-8">
-                              <note xml:id="u-note-70" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-71" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-72" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-73" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-74" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-75" pname="c" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-24" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-24" n="1">
-                           <note xml:id="u-note-76" pname="f" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-10" n="10" facs="#zone-1-10">
-                     <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-25" n="1">
-                           <note xml:id="u-note-77" pname="b" oct="4" dur="4"/>
-                           <note xml:id="u-note-78" pname="d" oct="4" dur="4"/>
-                           <note xml:id="u-note-79" pname="f" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-26" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-26" n="1">
-                           <beam xml:id="u-beam-9">
-                              <note xml:id="u-note-80" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-81" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-82" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-83" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-84" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-85" pname="f" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-27" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-27" n="1">
-                           <note xml:id="u-note-86" pname="b" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <pb xml:id="pb-2" n="2" facs="#surface-2"/>
-                  <measure xml:id="measure-11" n="11" facs="#zone-2-1">
-                     <staff xml:id="u-staff-28" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-28" n="1">
-                           <note xml:id="u-note-87" pname="e" oct="4" dur="4"/>
-                           <note xml:id="u-note-88" pname="g" oct="4" dur="4"/>
-                           <note xml:id="u-note-89" pname="b" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-29" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-29" n="1">
-                           <beam xml:id="u-beam-10">
-                              <note xml:id="u-note-90" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-91" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-92" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-93" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-94" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-95" pname="b" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-30" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-30" n="1">
-                           <note xml:id="u-note-96" pname="e" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-12" n="12" facs="#zone-2-2" right="dbl">
-                     <staff xml:id="u-staff-31" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-31" n="1">
-                           <note xml:id="u-note-97" pname="a" oct="4" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-32" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-32" n="1">
-                           <beam xml:id="u-beam-11">
-                              <note xml:id="u-note-98" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-99" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-100" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-101" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-102" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-103" pname="e" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-33" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-33" n="1">
-                           <note xml:id="u-note-104" pname="a" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
+               <measure xml:id="measure-9" n="9" facs="#zone-1-9">
+                  <staff xml:id="u-staff-22" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-22" n="1"><note xml:id="u-note-67" pname="f" oct="4" dur="4"/><note xml:id="u-note-68" pname="a" oct="4" dur="4"/><note xml:id="u-note-69" pname="c" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-23" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-23" n="1"><beam xml:id="u-beam-8"><note xml:id="u-note-70" pname="f" oct="4" dur="8"/><note xml:id="u-note-71" pname="a" oct="4" dur="8"/><note xml:id="u-note-72" pname="c" oct="4" dur="8"/><note xml:id="u-note-73" pname="f" oct="4" dur="8"/><note xml:id="u-note-74" pname="a" oct="4" dur="8"/><note xml:id="u-note-75" pname="c" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-24" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-24" n="1"><note xml:id="u-note-76" pname="f" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-10" n="10" facs="#zone-1-10">
+                  <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-25" n="1"><note xml:id="u-note-77" pname="b" oct="4" dur="4"/><note xml:id="u-note-78" pname="d" oct="4" dur="4"/><note xml:id="u-note-79" pname="f" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-26" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-26" n="1"><beam xml:id="u-beam-9"><note xml:id="u-note-80" pname="b" oct="4" dur="8"/><note xml:id="u-note-81" pname="d" oct="4" dur="8"/><note xml:id="u-note-82" pname="f" oct="4" dur="8"/><note xml:id="u-note-83" pname="b" oct="4" dur="8"/><note xml:id="u-note-84" pname="d" oct="4" dur="8"/><note xml:id="u-note-85" pname="f" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-27" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-27" n="1"><note xml:id="u-note-86" pname="b" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <pb xml:id="pb-2" n="2" facs="#surface-2"/>
+               <measure xml:id="measure-11" n="11" facs="#zone-2-1">
+                  <staff xml:id="u-staff-28" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-28" n="1"><note xml:id="u-note-87" pname="e" oct="4" dur="4"/><note xml:id="u-note-88" pname="g" oct="4" dur="4"/><note xml:id="u-note-89" pname="b" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-29" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-29" n="1"><beam xml:id="u-beam-10"><note xml:id="u-note-90" pname="e" oct="4" dur="8"/><note xml:id="u-note-91" pname="g" oct="4" dur="8"/><note xml:id="u-note-92" pname="b" oct="4" dur="8"/><note xml:id="u-note-93" pname="e" oct="4" dur="8"/><note xml:id="u-note-94" pname="g" oct="4" dur="8"/><note xml:id="u-note-95" pname="b" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-30" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-30" n="1"><note xml:id="u-note-96" pname="e" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-12" n="12" facs="#zone-2-2" right="dbl">
+                  <staff xml:id="u-staff-31" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-31" n="1"><note xml:id="u-note-97" pname="a" oct="4" dur="2" dots="1"/></layer></staff>
+                  <staff xml:id="u-staff-32" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-32" n="1"><beam xml:id="u-beam-11"><note xml:id="u-note-98" pname="a" oct="4" dur="8"/><note xml:id="u-note-99" pname="c" oct="4" dur="8"/><note xml:id="u-note-100" pname="e" oct="4" dur="8"/><note xml:id="u-note-101" pname="a" oct="4" dur="8"/><note xml:id="u-note-102" pname="c" oct="4" dur="8"/><note xml:id="u-note-103" pname="e" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-33" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-33" n="1"><note xml:id="u-note-104" pname="a" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
                </section>
                <section xml:id="section-1-3" n="3">
-                  <measure xml:id="measure-13" n="13" facs="#zone-2-3">
-                     <staff xml:id="u-staff-34" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-34" n="1">
-                           <note xml:id="u-note-105" pname="d" oct="4" dur="4"/>
-                           <note xml:id="u-note-106" pname="f" oct="4" dur="4"/>
-                           <note xml:id="u-note-107" pname="a" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-35" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-35" n="1">
-                           <beam xml:id="u-beam-12">
-                              <note xml:id="u-note-108" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-109" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-110" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-111" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-112" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-113" pname="a" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-36" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-36" n="1">
-                           <note xml:id="u-note-114" pname="d" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-14" n="14" facs="#zone-2-4">
-                     <staff xml:id="u-staff-37" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-37" n="1">
-                           <note xml:id="u-note-115" pname="g" oct="4" dur="4"/>
-                           <note xml:id="u-note-116" pname="b" oct="4" dur="4"/>
-                           <note xml:id="u-note-117" pname="d" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-38" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-38" n="1">
-                           <beam xml:id="u-beam-13">
-                              <note xml:id="u-note-118" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-119" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-120" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-121" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-122" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-123" pname="d" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-39" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-39" n="1">
-                           <note xml:id="u-note-124" pname="g" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-15" n="15" facs="#zone-2-5">
-                     <staff xml:id="u-staff-40" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-40" n="1">
-                           <note xml:id="u-note-125" pname="c" oct="4" dur="4"/>
-                           <note xml:id="u-note-126" pname="e" oct="4" dur="4"/>
-                           <note xml:id="u-note-127" pname="g" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-41" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-41" n="1">
-                           <beam xml:id="u-beam-14">
-                              <note xml:id="u-note-128" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-129" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-130" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-131" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-132" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-133" pname="g" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-42" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-42" n="1">
-                           <note xml:id="u-note-134" pname="c" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <sb xml:id="sb-2-6" n="2"/>
-                  <measure xml:id="measure-16" n="16" facs="#zone-2-6">
-                     <staff xml:id="u-staff-43" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-43" n="1">
-                           <note xml:id="u-note-135" pname="f" oct="4" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-44" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-44" n="1">
-                           <beam xml:id="u-beam-15">
-                              <note xml:id="u-note-136" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-137" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-138" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-139" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-140" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-141" pname="c" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-45" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-45" n="1">
-                           <note xml:id="u-note-142" pname="f" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-17" n="17" facs="#zone-2-7">
-                     <staff xml:id="u-staff-46" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-46" n="1">
-                           <note xml:id="u-note-143" pname="b" oct="4" dur="4"/>
-                           <note xml:id="u-note-144" pname="d" oct="4" dur="4"/>
-                           <note xml:id="u-note-145" pname="f" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-47" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-47" n="1">
-                           <beam xml:id="u-beam-16">
-                              <note xml:id="u-note-146" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-147" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-148" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-149" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-150" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-151" pname="f" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-48" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-48" n="1">
-                           <note xml:id="u-note-152" pname="b" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-18" n="18" facs="#zone-2-8">
-                     <staff xml:id="u-staff-49" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-49" n="1">
-                           <note xml:id="u-note-153" pname="e" oct="4" dur="4"/>
-                           <note xml:id="u-note-154" pname="g" oct="4" dur="4"/>
-                           <note xml:id="u-note-155" pname="b" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-50" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-50" n="1">
-                           <beam xml:id="u-beam-17">
-                              <note xml:id="u-note-156" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-157" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-158" pname="b" oct="4" dur="8"/>
-                              <note xml:id="u-note-159" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-160" pname="g" oct="4" dur="8"/>
-                              <note xml:id="u-note-161" pname="b" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-51" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-51" n="1">
-                           <note xml:id="u-note-162" pname="e" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-19" n="19" facs="#zone-2-9">
-                     <staff xml:id="u-staff-52" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-52" n="1">
-                           <note xml:id="u-note-163" pname="a" oct="4" dur="4"/>
-                           <note xml:id="u-note-164" pname="c" oct="4" dur="4"/>
-                           <note xml:id="u-note-165" pname="e" oct="4" dur="4"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-53" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-53" n="1">
-                           <beam xml:id="u-beam-18">
-                              <note xml:id="u-note-166" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-167" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-168" pname="e" oct="4" dur="8"/>
-                              <note xml:id="u-note-169" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-170" pname="c" oct="4" dur="8"/>
-                              <note xml:id="u-note-171" pname="e" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-54" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-54" n="1">
-                           <note xml:id="u-note-172" pname="a" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
-                  <measure xml:id="measure-20" n="20" facs="#zone-2-10" right="end">
-                     <staff xml:id="u-staff-55" n="1" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-55" n="1">
-                           <note xml:id="u-note-173" pname="d" oct="4" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-56" n="2" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-56" n="1">
-                           <beam xml:id="u-beam-19">
-                              <note xml:id="u-note-174" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-175" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-176" pname="a" oct="4" dur="8"/>
-                              <note xml:id="u-note-177" pname="d" oct="4" dur="8"/>
-                              <note xml:id="u-note-178" pname="f" oct="4" dur="8"/>
-                              <note xml:id="u-note-179" pname="a" oct="4" dur="8"/>
-                           </beam>
-                        </layer>
-                     </staff>
-                     <staff xml:id="u-staff-57" n="3" resp="#app-uploaded-encoding">
-                        <layer xml:id="u-layer-57" n="1">
-                           <note xml:id="u-note-180" pname="d" oct="2" dur="2" dots="1"/>
-                        </layer>
-                     </staff>
-                  </measure>
+               <measure xml:id="measure-13" n="13" facs="#zone-2-3">
+                  <staff xml:id="u-staff-34" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-34" n="1"><note xml:id="u-note-105" pname="d" oct="4" dur="4"/><note xml:id="u-note-106" pname="f" oct="4" dur="4"/><note xml:id="u-note-107" pname="a" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-35" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-35" n="1"><beam xml:id="u-beam-12"><note xml:id="u-note-108" pname="d" oct="4" dur="8"/><note xml:id="u-note-109" pname="f" oct="4" dur="8"/><note xml:id="u-note-110" pname="a" oct="4" dur="8"/><note xml:id="u-note-111" pname="d" oct="4" dur="8"/><note xml:id="u-note-112" pname="f" oct="4" dur="8"/><note xml:id="u-note-113" pname="a" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-36" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-36" n="1"><note xml:id="u-note-114" pname="d" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-14" n="14" facs="#zone-2-4">
+                  <staff xml:id="u-staff-37" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-37" n="1"><note xml:id="u-note-115" pname="g" oct="4" dur="4"/><note xml:id="u-note-116" pname="b" oct="4" dur="4"/><note xml:id="u-note-117" pname="d" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-38" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-38" n="1"><beam xml:id="u-beam-13"><note xml:id="u-note-118" pname="g" oct="4" dur="8"/><note xml:id="u-note-119" pname="b" oct="4" dur="8"/><note xml:id="u-note-120" pname="d" oct="4" dur="8"/><note xml:id="u-note-121" pname="g" oct="4" dur="8"/><note xml:id="u-note-122" pname="b" oct="4" dur="8"/><note xml:id="u-note-123" pname="d" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-39" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-39" n="1"><note xml:id="u-note-124" pname="g" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-15" n="15" facs="#zone-2-5">
+                  <staff xml:id="u-staff-40" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-40" n="1"><note xml:id="u-note-125" pname="c" oct="4" dur="4"/><note xml:id="u-note-126" pname="e" oct="4" dur="4"/><note xml:id="u-note-127" pname="g" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-41" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-41" n="1"><beam xml:id="u-beam-14"><note xml:id="u-note-128" pname="c" oct="4" dur="8"/><note xml:id="u-note-129" pname="e" oct="4" dur="8"/><note xml:id="u-note-130" pname="g" oct="4" dur="8"/><note xml:id="u-note-131" pname="c" oct="4" dur="8"/><note xml:id="u-note-132" pname="e" oct="4" dur="8"/><note xml:id="u-note-133" pname="g" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-42" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-42" n="1"><note xml:id="u-note-134" pname="c" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <sb xml:id="sb-2-6" n="2"/>
+               <scoreDef xml:id="scoredef-change-1" keysig="1s"/>
+               <measure xml:id="measure-16" n="16" facs="#zone-2-6">
+                  <staff xml:id="u-staff-43" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-43" n="1"><note xml:id="u-note-135" pname="f" oct="4" dur="2" dots="1"/></layer></staff>
+                  <staff xml:id="u-staff-44" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-44" n="1"><beam xml:id="u-beam-15"><note xml:id="u-note-136" pname="f" oct="4" dur="8"/><note xml:id="u-note-137" pname="a" oct="4" dur="8"/><note xml:id="u-note-138" pname="c" oct="4" dur="8"/><note xml:id="u-note-139" pname="f" oct="4" dur="8"/><note xml:id="u-note-140" pname="a" oct="4" dur="8"/><note xml:id="u-note-141" pname="c" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-45" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-45" n="1"><note xml:id="u-note-142" pname="f" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-17" n="17" facs="#zone-2-7">
+                  <staff xml:id="u-staff-46" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-46" n="1"><note xml:id="u-note-143" pname="b" oct="4" dur="4"/><note xml:id="u-note-144" pname="d" oct="4" dur="4"/><note xml:id="u-note-145" pname="f" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-47" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-47" n="1"><beam xml:id="u-beam-16"><note xml:id="u-note-146" pname="b" oct="4" dur="8"/><note xml:id="u-note-147" pname="d" oct="4" dur="8"/><note xml:id="u-note-148" pname="f" oct="4" dur="8"/><note xml:id="u-note-149" pname="b" oct="4" dur="8"/><note xml:id="u-note-150" pname="d" oct="4" dur="8"/><note xml:id="u-note-151" pname="f" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-48" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-48" n="1"><note xml:id="u-note-152" pname="b" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-18" n="18" facs="#zone-2-8">
+                  <staff xml:id="u-staff-49" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-49" n="1"><note xml:id="u-note-153" pname="e" oct="4" dur="4"/><note xml:id="u-note-154" pname="g" oct="4" dur="4"/><note xml:id="u-note-155" pname="b" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-50" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-50" n="1"><beam xml:id="u-beam-17"><note xml:id="u-note-156" pname="e" oct="4" dur="8"/><note xml:id="u-note-157" pname="g" oct="4" dur="8"/><note xml:id="u-note-158" pname="b" oct="4" dur="8"/><note xml:id="u-note-159" pname="e" oct="4" dur="8"/><note xml:id="u-note-160" pname="g" oct="4" dur="8"/><note xml:id="u-note-161" pname="b" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-51" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-51" n="1"><note xml:id="u-note-162" pname="e" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-19" n="19" facs="#zone-2-9">
+                  <staff xml:id="u-staff-52" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-52" n="1"><note xml:id="u-note-163" pname="a" oct="4" dur="4"/><note xml:id="u-note-164" pname="c" oct="4" dur="4"/><note xml:id="u-note-165" pname="e" oct="4" dur="4"/></layer></staff>
+                  <staff xml:id="u-staff-53" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-53" n="1"><beam xml:id="u-beam-18"><note xml:id="u-note-166" pname="a" oct="4" dur="8"/><note xml:id="u-note-167" pname="c" oct="4" dur="8"/><note xml:id="u-note-168" pname="e" oct="4" dur="8"/><note xml:id="u-note-169" pname="a" oct="4" dur="8"/><note xml:id="u-note-170" pname="c" oct="4" dur="8"/><note xml:id="u-note-171" pname="e" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-54" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-54" n="1"><note xml:id="u-note-172" pname="a" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
+               <measure xml:id="measure-20" n="20" facs="#zone-2-10" right="end">
+                  <staff xml:id="u-staff-55" n="1" resp="#app-uploaded-encoding"><layer xml:id="u-layer-55" n="1"><note xml:id="u-note-173" pname="d" oct="4" dur="2" dots="1"/></layer></staff>
+                  <staff xml:id="u-staff-56" n="2" resp="#app-uploaded-encoding"><layer xml:id="u-layer-56" n="1"><beam xml:id="u-beam-19"><note xml:id="u-note-174" pname="d" oct="4" dur="8"/><note xml:id="u-note-175" pname="f" oct="4" dur="8"/><note xml:id="u-note-176" pname="a" oct="4" dur="8"/><note xml:id="u-note-177" pname="d" oct="4" dur="8"/><note xml:id="u-note-178" pname="f" oct="4" dur="8"/><note xml:id="u-note-179" pname="a" oct="4" dur="8"/></beam></layer></staff>
+                  <staff xml:id="u-staff-57" n="3" resp="#app-uploaded-encoding"><layer xml:id="u-layer-57" n="1"><note xml:id="u-note-180" pname="d" oct="2" dur="2" dots="1"/></layer></staff>
+               </measure>
                </section>
             </score>
          </mdiv>
