@@ -414,7 +414,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-12" n="12" facs="#zone-2-2" right="dbl">
+                  <measure xml:id="measure-12" n="12" facs="#zone-2-2">
                      <staff xml:id="u-staff-31" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-31" n="1">
                            <note xml:id="u-note-97" pname="a" oct="4" dur="2" dots="1"/>
