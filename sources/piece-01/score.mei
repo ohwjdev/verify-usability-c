@@ -106,6 +106,14 @@
                <p>Edit</p>
             </changeDesc>
          </change>
+         <change n="9" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Corrected during review: Encoding of T0002 accepted.</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -375,7 +383,7 @@
                   <measure xml:id="measure-10" n="10" facs="#zone-1-10">
                      <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-25" n="1">
-                           <note xml:id="u-note-77" pname="b" oct="5" dur="4"/>
+                           <note xml:id="u-note-77" dur="4" oct="4" pname="b"/>
                            <note xml:id="u-note-78" pname="d" oct="4" dur="4"/>
                            <note xml:id="u-note-79" pname="f" oct="4" dur="4"/>
                         </layer>
