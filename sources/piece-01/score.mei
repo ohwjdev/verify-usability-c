@@ -26,7 +26,7 @@
             <application xml:id="app-uploaded-encoding">
                <name>Uploaded encoding</name>
             </application>
-            <application xml:id="app-mei-friend">
+            <application xml:id="app-mei-friend" version="1.8.2" enddate="2026-12-24T17:08:06">
                <name>mei-friend</name>
             </application>
          </appInfo>
@@ -375,7 +375,7 @@
                   <measure xml:id="measure-10" n="10" facs="#zone-1-10">
                      <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-25" n="1">
-                           <note xml:id="u-note-77" pname="b" oct="5" dur="4"/>
+                           <note xml:id="u-note-77" dur="4" oct="4" pname="b"/>
                            <note xml:id="u-note-78" pname="d" oct="4" dur="4"/>
                            <note xml:id="u-note-79" pname="f" oct="4" dur="4"/>
                         </layer>
