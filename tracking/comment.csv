@@ -1,4 +1,4 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 e610e558,P0005,S0001,fail,1,,,297915765,2026-12-24T15:55:47.976Z,true,,"verify 20261224: test only, set a key of one sharp at measure 16",
 027c3933,T0002,,comment,,,,297915765,2026-12-24T16:05:15Z,,,"verify 20261224: comment, with a comma and ""quotes""",
-8801a2ad,T0002,S0001,fail,1,10,10,297915765,2026-12-24T16:07:18.717Z,,,verify 20261224: the first note of measure 10 is an octave too high,
+8801a2ad,T0002,S0001,fail,1,10,10,297915765,2026-12-24T16:07:18.717Z,true,,verify 20261224: the first note of measure 10 is an octave too high,
