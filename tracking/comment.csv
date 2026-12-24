@@ -1,2 +1,3 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 e610e558,P0005,S0001,fail,1,,,297915765,2026-12-24T15:55:47.976Z,true,,"verify 20261224: test only, set a key of one sharp at measure 16",
+,T0002,,comment,,,,,,,,"verify 20261224: comment, with a comma and ""quotes""",
