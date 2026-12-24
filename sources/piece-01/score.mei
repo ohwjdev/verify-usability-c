@@ -172,7 +172,7 @@
                   <measure xml:id="measure-2" n="2" facs="#zone-1-2">
                      <staff xml:id="u-staff-4" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-4" n="1">
-                           <note xml:id="u-note-11" pname="f" oct="4" dur="4"/>
+                           <note xml:id="u-note-11" pname="g" oct="4" dur="4"/>
                            <note xml:id="u-note-12" pname="a" oct="4" dur="4"/>
                            <note xml:id="u-note-13" pname="c" oct="4" dur="4"/>
                         </layer>
@@ -364,7 +364,7 @@
                   <measure xml:id="measure-10" n="10" facs="#zone-1-10">
                      <staff xml:id="u-staff-25" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-25" n="1">
-                           <note xml:id="u-note-77" pname="b" oct="4" dur="4"/>
+                           <note xml:id="u-note-77" pname="b" oct="5" dur="4"/>
                            <note xml:id="u-note-78" pname="d" oct="4" dur="4"/>
                            <note xml:id="u-note-79" pname="f" oct="4" dur="4"/>
                         </layer>
@@ -414,7 +414,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-12" n="12" facs="#zone-2-2">
+                  <measure xml:id="measure-12" n="12" facs="#zone-2-2" right="dbl">
                      <staff xml:id="u-staff-31" n="1" resp="#app-uploaded-encoding">
                         <layer xml:id="u-layer-31" n="1">
                            <note xml:id="u-note-97" pname="a" oct="4" dur="2" dots="1"/>
