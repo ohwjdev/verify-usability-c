@@ -293,7 +293,7 @@
                   <sb xml:id="sb-1-6" n="1"/>
                   <measure xml:id="measure-6" n="6" facs="#zone-1-6">
                      <staff xml:id="staff-1" n="1">
-                        <layer xml:id="layer-1" n="1"/>
+                        <layer xml:id="layer-1" n="1"><note xml:id="v1224-a" pname="d" oct="4" dur="4"/><note xml:id="v1224-b" pname="f" oct="4" dur="4"/><note xml:id="v1224-c" pname="a" oct="4" dur="4"/></layer>
                      </staff>
                      <staff xml:id="staff-2" n="2">
                         <layer xml:id="layer-2" n="1"/>
